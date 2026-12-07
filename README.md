@@ -1,10 +1,15 @@
-# Playrooms - Переход на единую страницу проекта
+# Playrooms - Мод-меню и таблица Cheat Engine
 
-Этот отдельный репозиторий заархивирован: русификатор со шрифтами, внутриигровое мод-меню и таблица Cheat Engine для **Playrooms** собраны на единой странице игры.
+Внутриигровое мод-меню на русском и таблица Cheat Engine (`.CT`) для одиночной игры **Playrooms** (Windows и Steam Deck).
 
-- **[Все файлы, мод-меню и обновления на Boosty](https://boosty.to/cd_tixo/posts/0008f686-0666-4398-a5c7-c8a5b6d26d69)**
-- **[Основной репозиторий Playrooms на GitHub](https://github.com/neoru-droid/playrooms-ru)**
-- **[Все переводы и мод-меню с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/games/playrooms/)**
-- **[Канал обновлений и релизов в Telegram (@neoru_droid)](https://t.me/neoru_droid)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/playrooms/)**
 
-Все релизы открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [странице Boosty](https://boosty.to/cd_tixo).
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/playrooms-trainer-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/0008f686-0666-4398-a5c7-c8a5b6d26d69) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
+## Ссылки
+
+- [Страница игры с видео-демо и установкой](https://neoru-droid.github.io/games/playrooms/)
+- [Отдельный русификатор текста и шрифтов (GitHub)](https://github.com/neoru-droid/playrooms-ru)
+- [Все переводы и мод-меню с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)
+- [Зеркало архивов на GitHub Releases](https://github.com/neoru-droid/playrooms-trainer-ru/releases/latest)
+- Лицензия: [MIT](LICENSE)
